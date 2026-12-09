@@ -1,0 +1,10 @@
+Evidencia de ejecución del caso 1: Singleton
+Salida proporcionada por el usuario.
+
+Comando:
+dotnet run --project Caso1
+
+Salida:
+Leyendo configuración del disco...
+Sucursal Central - impuesto 15%
+115.00

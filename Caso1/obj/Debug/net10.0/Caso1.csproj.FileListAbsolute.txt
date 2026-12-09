@@ -1,0 +1,14 @@
+C:\Users\NicolasSoria\Desktop\Proyecto-PrograIV\Actividad-2\Caso1\bin\Debug\net10.0\Caso1.exe
+C:\Users\NicolasSoria\Desktop\Proyecto-PrograIV\Actividad-2\Caso1\bin\Debug\net10.0\Caso1.deps.json
+C:\Users\NicolasSoria\Desktop\Proyecto-PrograIV\Actividad-2\Caso1\bin\Debug\net10.0\Caso1.runtimeconfig.json
+C:\Users\NicolasSoria\Desktop\Proyecto-PrograIV\Actividad-2\Caso1\bin\Debug\net10.0\Caso1.dll
+C:\Users\NicolasSoria\Desktop\Proyecto-PrograIV\Actividad-2\Caso1\bin\Debug\net10.0\Caso1.pdb
+C:\Users\NicolasSoria\Desktop\Proyecto-PrograIV\Actividad-2\Caso1\obj\Debug\net10.0\Caso1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NicolasSoria\Desktop\Proyecto-PrograIV\Actividad-2\Caso1\obj\Debug\net10.0\Caso1.AssemblyInfoInputs.cache
+C:\Users\NicolasSoria\Desktop\Proyecto-PrograIV\Actividad-2\Caso1\obj\Debug\net10.0\Caso1.AssemblyInfo.cs
+C:\Users\NicolasSoria\Desktop\Proyecto-PrograIV\Actividad-2\Caso1\obj\Debug\net10.0\Caso1.csproj.CoreCompileInputs.cache
+C:\Users\NicolasSoria\Desktop\Proyecto-PrograIV\Actividad-2\Caso1\obj\Debug\net10.0\Caso1.dll
+C:\Users\NicolasSoria\Desktop\Proyecto-PrograIV\Actividad-2\Caso1\obj\Debug\net10.0\refint\Caso1.dll
+C:\Users\NicolasSoria\Desktop\Proyecto-PrograIV\Actividad-2\Caso1\obj\Debug\net10.0\Caso1.pdb
+C:\Users\NicolasSoria\Desktop\Proyecto-PrograIV\Actividad-2\Caso1\obj\Debug\net10.0\Caso1.genruntimeconfig.cache
+C:\Users\NicolasSoria\Desktop\Proyecto-PrograIV\Actividad-2\Caso1\obj\Debug\net10.0\ref\Caso1.dll
